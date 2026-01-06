@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>CNPJ 11.003.135/0001-27 — Consulta Completa</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: #0f0f0f;
+        color: #eaeaea;
+        scroll-behavior: smooth;
+    }
+    header {
+        background: #111;
+        padding: 20px;
+        text-align: center;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        border-bottom: 1px solid #222;
+    }
+    header h1 {
+        margin: 0;
+        font-size: 20px;
+    }
+    nav {
+        margin-top: 10px;
+    }
+    nav button {
+        margin: 4px;
+        padding: 8px 12px;
+        border: none;
+        background: #1f1f1f;
+        color: #fff;
+        cursor: pointer;
+        border-radius: 4px;
+    }
+    nav button:hover {
+        background: #333;
+    }
+    section {
+        padding: 40px 20px;
+        border-bottom: 1px solid #222;
+    }
+    h2 {
+        border-left: 4px solid #00ff99;
+        padding-left: 10px;
+    }
+    .box {
+        background: #151515;
+        padding: 15px;
+        border-radius: 6px;
+        margin-top: 10px;
+    }
+    footer {
+        text-align: center;
+        padding: 20px;
+        font-size: 12px;
+        background: #111;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>CNPJ 11.003.135/0001-27</h1>
+    <nav>
+        <button onclick="go('identificacao')">Identificação</button>
+        <button onclick="go('endereco')">Endereço</button>
+        <button onclick="go('atividade')">Atividade</button>
+        <button onclick="go('socios')">Sócios</button>
+        <button onclick="go('situacao')">Situação</button>
+        <button onclick="go('contato')">Contato</button>
+        <button onclick="go('financeiro')">Financeiro</button>
+        <button onclick="go('juridico')">Jurídico</button>
+        <button onclick="go('historico')">Histórico</button>
+    </nav>
+</header>
+
+<section id="identificacao">
+    <h2>Identificação da Empresa</h2>
+    <div class="box">
+        <p><strong>CNPJ:</strong> 11.003.135/0001-27</p>
+        <p><strong>Razão Social:</strong> —</p>
+        <p><strong>Nome Fantasia:</strong> —</p>
+        <p><strong>Natureza Jurídica:</strong> —</p>
+        <p><strong>Porte:</strong> —</p>
+        <p><strong>Data de Abertura:</strong> —</p>
+    </div>
+</section>
+
+<section id="endereco">
+    <h2>Endereço</h2>
+    <div class="box">
+        <p><strong>Logradouro:</strong> —</p>
+        <p><strong>Número:</strong> —</p>
+        <p><strong>Bairro:</strong> —</p>
+        <p><strong>Cidade:</strong> —</p>
+        <p><strong>Estado:</strong> —</p>
+        <p><strong>CEP:</strong> —</p>
+    </div>
+</section>
+
+<section id="atividade">
+    <h2>Atividade Econômica</h2>
+    <div class="box">
+        <p><strong>CNAE Principal:</strong> —</p>
+        <p><strong>Descrição:</strong> —</p>
+        <p><strong>CNAEs Secundários:</strong></p>
+        <ul>
+            <li>—</li>
+        </ul>
+    </div>
+</section>
+
+<section id="socios">
+    <h2>Quadro Societário</h2>
+    <div class="box">
+        <ul>
+            <li>Nome do Sócio — Qualificação — Participação</li>
+        </ul>
+    </div>
+</section>
+
+<section id="situacao">
+    <h2>Situação Cadastral</h2>
+    <div class="box">
+        <p><strong>Status:</strong> —</p>
+        <p><strong>Data Situação:</strong> —</p>
+        <p><strong>Motivo:</strong> —</p>
+    </div>
+</section>
+
+<section id="contato">
+    <h2>Contato</h2>
+    <div class="box">
+        <p><strong>Telefone:</strong> —</p>
+        <p><strong>Email:</strong> —</p>
+    </div>
+</section>
+
+<section id="financeiro">
+    <h2>Dados Financeiros (quando disponíveis)</h2>
+    <div class="box">
+        <p><strong>Capital Social:</strong> —</p>
+        <p><strong>Faixa de Faturamento:</strong> —</p>
+        <p><strong>Regime Tributário:</strong> —</p>
+    </div>
+</section>
+
+<section id="juridico">
+    <h2>Informações Jurídicas</h2>
+    <div class="box">
+        <p><strong>Simples Nacional:</strong> —</p>
+        <p><strong>ME / EPP:</strong> —</p>
+        <p><strong>Órgão Registrador:</strong> —</p>
+    </div>
+</section>
+
+<section id="historico">
+    <h2>Histórico e Observações</h2>
+    <div class="box">
+        <p>Alterações contratuais, mudanças de endereço, eventos relevantes.</p>
+    </div>
+</section>
+
+<footer>
+    Página única — Todos os botões apontam para esta index.html
+</footer>
+
+<script>
+function go(id) {
+    document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>
